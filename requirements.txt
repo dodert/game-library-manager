@@ -1,11 +1,11 @@
 fastapi>=0.165.0
-uvicorn[standard]>=0.54.0
+uvicorn[standard]>=0.55.0
 sqlalchemy>=2.1.9
 pydantic-settings>=2.16.3
 psycopg[binary]>=3.3.9
 python-multipart>=0.0.34
-httpx>=0.28.1
+httpx>=0.29.0
 alembic>=1.20.1
 pillow>=13.0.0
-zxing-cpp>=3.2.0
+zxing-cpp>=3.2.0.post1
 qrcode>=8.2
